@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="ServicesApp.exe" version="1.0.0.1" publicKeyToken="3ee42b1822214f60" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="ServicesApp" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="ServicesApp.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="ServicesApp.exe" size="35776">
+      <assemblyIdentity name="ServicesApp" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>WO39S1iLj+JmqLTjTUcep3yIi6qTkFQT3MevSjIySvQ=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="ServicesApp.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=EZESILVADL\ezesi" issuerKeyHash="1418feb2bbc098101eca662282b9ec12188f7927" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>Q3B+rp0x03ZPDF1XflCH4IuVVuyvEGSPcpW+Efm7v8I=</DigestValue></Reference></SignedInfo><SignatureValue>uGWgAXXu9sV71YvFgOxXshEv+HYpyMGjioexTOD+3ggIvA5llWS3V5pdxsZl56uAd+N1wGNBl0Vpwv2UgvLG54IihZJMfRJdywX8iTDqM7Lcyw8VF+zJBpk1Hs7Zvd2nRVPPxgL5KsZpOwomPDptKUf4+293tufVY9Xc0xexZxE=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>uLqz4ktM4wqemIpYZI0ZdTo/VXBL4FwWw/E6rZR3JJStDLq6UopcEDIz3hWZbqCSe8/ys7oyRCE7oGxftnLC7ByNbSenLoTdlJnWpf4p46kCgbvscAzLkSVWZqyyHc2ECFyhu4AFW3S8oRDhz8BCaNC24B6ToGwqoyhjXmvyjSU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="c2bfbbf911be95728f6410afec56958be087507e575d0c4f76d3319dae7e7043" Description="" Url=""><as:assemblyIdentity name="ServicesApp.exe" version="1.0.0.1" publicKeyToken="3ee42b1822214f60" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=EZESILVADL\ezesi</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>KiUAHE0uri2U7w/qRAn58/62cxHXcPlXokIy2jmYJBI=</DigestValue></Reference></SignedInfo><SignatureValue>GnzBaAGzWJrrSFtOiFa2ux/e8x411KtkYcW44fr4zq5cyti5O3pBYL6HWKL49xhxiYnuY0hYn0a0HbmP69bMvYxkoCQVV74FP5pANLWagFk/DC4WCMrMFLQsa0Kxs6x9VYLC7oFNsjOaMYcKNmP3gwHlLG2LCLCpHjyLdPEf/MM=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>uLqz4ktM4wqemIpYZI0ZdTo/VXBL4FwWw/E6rZR3JJStDLq6UopcEDIz3hWZbqCSe8/ys7oyRCE7oGxftnLC7ByNbSenLoTdlJnWpf4p46kCgbvscAzLkSVWZqyyHc2ECFyhu4AFW3S8oRDhz8BCaNC24B6ToGwqoyhjXmvyjSU=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB2TCCAUKgAwIBAgIQTBG6WcqSbpxNcGown7mJvTANBgkqhkiG9w0BAQsFADArMSkwJwYDVQQDHiAARQBaAEUAUwBJAEwAVgBBAEQATABcAGUAegBlAHMAaTAeFw0yNTA5MDIyMzQ1MDNaFw0yNjA5MDMwNTQ1MDNaMCsxKTAnBgNVBAMeIABFAFoARQBTAEkATABWAEEARABMAFwAZQB6AGUAcwBpMIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC4urPiS0zjCp6YilhkjRl1Oj9VcEvgXBbD8TqtlHcklK0MurpSilwQMjPeFZluoJJ7z/KzujJEITugbF+2csLsHI1tJ6cuhN2Umdal/injqQKBu+xwDMuRJVZmrLIdzYQIXKG7gAVbdLyhEOHPwEJo0LbgHpOgbCqjKGNea/KNJQIDAQABMA0GCSqGSIb3DQEBCwUAA4GBADVGawIEYKRp+zxW7SkI/ThOCVf6xdUQqSib2r5X09sQs4hx9tQt3NdVSQB0Iuxa6bPQfAQwGzbWG6ws/AgEtlLl4qzDfSPXY2IDY5ANi+qkD20LI7B5DJvMXJeMPf59mPCvQx9C5NTteoulXdccgGq6NSzy4dTDCh4vGtmiVr59</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

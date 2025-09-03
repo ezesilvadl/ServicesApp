@@ -1,0 +1,15 @@
+C:\Apps\ServicesApp\ServicesApp\bin\Debug\ServicesApp.exe.config
+C:\Apps\ServicesApp\ServicesApp\bin\Debug\ServicesApp.exe
+C:\Apps\ServicesApp\ServicesApp\bin\Debug\ServicesApp.pdb
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.csproj.AssemblyReference.cache
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.Form1.resources
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.Properties.Resources.resources
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.csproj.GenerateResource.cache
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.csproj.CoreCompileInputs.cache
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.exe
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.pdb
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.exe.config
+C:\Apps\ServicesApp\ServicesApp\bin\Debug\ServicesApp.exe.manifest
+C:\Apps\ServicesApp\ServicesApp\bin\Debug\ServicesApp.application
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.exe.manifest
+C:\Apps\ServicesApp\ServicesApp\obj\Debug\ServicesApp.application
